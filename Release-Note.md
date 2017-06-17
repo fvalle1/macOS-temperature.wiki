@@ -1,5 +1,3 @@
-# Release Note
-
 ###v 1.0.1
 * [FEATURE] Automatically update values
 * [FEATURE] AutoLayout
